@@ -1,0 +1,14 @@
+{
+  "pins" : [
+    {
+      "identity" : "lottie-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/airbnb/lottie-ios.git",
+      "state" : {
+        "revision" : "3f5a5e33d3b0f4e6f7c5b0c7d5f8e7d9b0a1c2e3",
+        "version" : "4.4.0"
+      }
+    }
+  ],
+  "version" : 2
+}
